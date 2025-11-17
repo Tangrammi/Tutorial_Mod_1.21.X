@@ -1,0 +1,40 @@
+{
+	"schemaVersion": 1,
+	"id": "tutorialmod",
+	"version": "${version}",
+	"name": "Tutorial Mod",
+	"description": "Tutorial Mod by Kaupenjoel",
+	"authors": [
+		"Kaupenjoel"
+	],
+	"contact": {
+		"homepage": "https://kaupenjoel.net/",
+		"sources": "https://github.com/Tutorials-By-Kaupenjoel/Fabric-Tutorial-1.21.X"
+	},
+	"license": "MIT",
+	"icon": "assets/tutorialmod/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.iceistnice.tutorialmod.TutorialMod"
+		],
+		"fabric-datagen": [
+			"net.iceistnice.tutorialmod.TutorialModDataGenerator"
+		],
+        "client": [
+            "net.iceistnice.tutorialmod.TutorialModClient"
+        ]
+	},
+	"mixins": [
+		"tutorialmod.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.17.3",
+		"minecraft": "~1.21",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
